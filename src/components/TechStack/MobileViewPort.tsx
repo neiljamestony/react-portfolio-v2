@@ -23,7 +23,8 @@ export default function MobileViewPort() {
         "MongoDB",
         "MySQL",
         "PostgreSQL",
-        "Prisma"
+        "Prisma",
+        "Supabase"
     ];
 
     const devOpsTech = [
