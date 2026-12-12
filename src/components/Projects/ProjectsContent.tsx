@@ -2,7 +2,7 @@ import { Box, Typography } from "@mui/material"
 import { ArrowUpRight, FolderGit2 } from "lucide-react"
 
 const projects = [
-  { name: "Quiz App", url: "https://quiz-daily.netlify.app/" },
+  { name: "Quiz App", url: "https://quiz-daily.vercel.app/" },
   { name: "Taskflow", url: "https://taskflow-fe-new.vercel.app/" },
   { name: "NutStuff", url: "https://nutstuff.vercel.app/" }
 ]
