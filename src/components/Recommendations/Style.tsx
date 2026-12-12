@@ -7,7 +7,7 @@ export const RecommendationTitle = {
 export const SwiperContainer = {
     width: '100%', 
     height: '340px',
-    boxSizing: 'border-box',
+    boxSizing: 'border-box' as const,
     borderRadius: '10px',
     padding: 5
 }
@@ -58,7 +58,7 @@ export const MobileViewPortRecommendationTitle = {
 export const SwiperContainerMobile = {
     width: '100%', 
     height: '430px',
-    boxSizing: 'border-box',
+    boxSizing: 'border-box' as const,
     borderRadius: '10px',
     padding: 5
 }
