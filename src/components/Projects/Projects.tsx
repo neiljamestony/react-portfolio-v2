@@ -23,8 +23,8 @@ export default function Projects() {
       repoLink: "https://github.com/neiljamestony/contact-app"
     },
     {
-      name: "Navtask",
-      repoLink: "https://navtask-fe-new.vercel.app/"
+      name: "Taskflow",
+      repoLink: "https://taskflow-fe-new.vercel.app/"
     },
     {
       name: "NutStuff",
