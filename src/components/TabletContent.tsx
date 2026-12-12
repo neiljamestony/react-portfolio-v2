@@ -9,10 +9,10 @@ import Recommendations from './Recommendations/Recommendations'
 
 export default function TabletContent() {
   return (
-    <Container maxWidth="md">
-        <Stack spacing={1}>
+    <Container maxWidth="md" className="portfolio-layout">
+        <Stack spacing={2}>
             <TabletViewPort/>
-            <Grid container>
+            <Grid container spacing={2}>
                 <Grid size={12}>
                     <About/>
                 </Grid>

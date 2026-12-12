@@ -4,10 +4,10 @@ import { useAppSelector } from "../../redux/hook/hook"
 export default function Footer() {
   const { theme } = useAppSelector((state) => state.themeState)
   return (
-    <Box sx={{ height: 70, marginTop: 20, marginBottom: 5 }}>
-        <Divider/>
-        <Box textAlign="center" color={theme === "dark" ? "#fff" : "black"} mt={5}>
-            <Typography variant="subtitle2" sx={{ fontFamily: "Poppins, sans-serif", fontSize: 13, fontWeight: "normal", fontStyle: "italic" }}>&copy; 2025 Neil James Tony Perdigon. All rights reserved.</Typography>
+    <Box className="portfolio-footer" sx={{ color: theme === "dark" ? "#fff" : "black" }}>
+        <Divider />
+        <Box className="portfolio-footer-content">
+            <Typography variant="subtitle2">© {new Date().getFullYear()} Neil James Tony Perdigon</Typography>
         </Box>
     </Box>
   )

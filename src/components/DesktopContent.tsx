@@ -11,26 +11,26 @@ import Recommendations from './Recommendations/Recommendations'
 
 export default function DesktopContent() {
   return (
-    <Container maxWidth="md">
-        <Stack spacing={1}>
+    <Container maxWidth="md" className="portfolio-layout">
+        <Stack spacing={2}>
             <DesktopViewPort/>
-            <Grid container>
-                <Grid size={12}>
+            <Grid container spacing={2}>
+                <Grid size={{ xs: 12, md: 6 }}>
                     <About/>
                 </Grid>
-                <Grid size={12}>
+                <Grid size={{ xs: 12, md: 6 }}>
                 <Experience/>
                 </Grid>
-                <Grid size={12}>
+                <Grid size={{ xs: 12, md: 6 }}>
                     <TechStack/>
                 </Grid>
-                <Grid size={12}>
+                <Grid size={{ xs: 12, md: 6 }}>
                     <Social/>
                 </Grid>
-                <Grid size={12}>
+                <Grid size={{ xs: 12, md: 6 }}>
                     <Projects/>
                 </Grid>
-                <Grid size={12}>
+                <Grid size={{ xs: 12, md: 6 }}>
                     <Recommendations/>
                 </Grid>
             </Grid>

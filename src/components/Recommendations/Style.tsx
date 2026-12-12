@@ -6,7 +6,8 @@ export const RecommendationTitle = {
 
 export const SwiperContainer = {
     width: '100%', 
-    height: '200px', 
+    height: '340px',
+    boxSizing: 'border-box',
     borderRadius: '10px',
     padding: 5
 }
@@ -18,8 +19,8 @@ export const ImageContainer = {
 }
 
 export const ImageStyle = {
-    height: 80,
-    width: 80,
+    height: 56,
+    width: 56,
     borderRadius: '50%',
     objectFit: 'cover',
 }
@@ -27,23 +28,23 @@ export const ImageStyle = {
 export const ColleagueName = {
     fontFamily: "Poppins, sans-serif", 
     textAlign: "center", 
-    fontSize: 13, 
+    fontSize: 14,
     fontWeight: "bold",
 }
 
 export const ColleaguePosition = {
     fontFamily: "Poppins, sans-serif", 
     textAlign: "center", 
-    fontSize: 11
+    fontSize: 12
 }
 
 export const ColleagueFeedback = {
     fontFamily: "Poppins, sans-serif", 
     textAlign: "center", 
-    padding: 2, 
+    padding: 0,
     fontStyle: 'italic', 
-    fontSize: 10,
-    paddingBottom: 10
+    fontSize: 13,
+    lineHeight: 1.65
 }
 
 // MOBILE VIEW PORT
@@ -56,14 +57,15 @@ export const MobileViewPortRecommendationTitle = {
 
 export const SwiperContainerMobile = {
     width: '100%', 
-    height: '300px', 
+    height: '430px',
+    boxSizing: 'border-box',
     borderRadius: '10px',
     padding: 5
 }
 
 export const MobileImageStyle = {
-    height: 110,
-    width: 110,
+    height: 58,
+    width: 58,
     borderRadius: '50%',
     objectFit: 'cover',
 }

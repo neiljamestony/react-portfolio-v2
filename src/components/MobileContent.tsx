@@ -11,10 +11,10 @@ import About from './About/About'
 
 export default function MobileContent() {
   return (
-    <Container maxWidth="md" sx={{ margin: 0, padding: 0 }}>
-        <Stack spacing={1}>
+    <Container maxWidth="md" className="portfolio-layout" sx={{ margin: 0, padding: 0 }}>
+        <Stack spacing={2}>
             <MobileViewPort/>
-            <Grid container spacing={1}>
+            <Grid container spacing={2}>
                 <Grid size={12}>
                     <About/>
                 </Grid>

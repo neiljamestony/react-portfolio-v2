@@ -1,4 +1,5 @@
 import { Typography, Box, Stack } from '@mui/material'
+import { Quote } from 'lucide-react'
 import { SwiperContainerMobile, ImageContainer, MobileImageStyle, ColleagueName, ColleaguePosition, ColleagueFeedback, MobileViewPortRecommendationTitle } from './Style';
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
@@ -33,9 +34,9 @@ export default function MobileViewPort() {
   ];
 
   return (
-    <Box>
+    <Box className="portfolio-section recommendation-section">
         <Box sx={{...MobileViewPortRecommendationTitle, color: theme === "dark" ? "#fff" : "black"}}>Recommendations</Box>
-        <Box mt={5}>
+        <Box mt={2}>
             <Swiper
             slidesPerView={1}
             loop={true}
@@ -44,18 +45,21 @@ export default function MobileViewPort() {
                 disableOnInteraction: false,
             }}
             modules={[Autoplay]}
-            style={{...SwiperContainerMobile, backgroundColor: theme === "dark" ? "black" : "#fff" }}
+            style={{...SwiperContainerMobile, backgroundColor: theme === "dark" ? "#111" : "#f6f6f6" }}
             className="mySwiper"
             >
             {recommendations.map((reco, idx) => (
                 <SwiperSlide key={idx}>
-                    <Stack spacing={1}>
-                        <Box sx={ImageContainer}>
+                    <Stack className="recommendation-slide" spacing={2}>
+                        <Quote className="recommendation-quote-mark" size={28} aria-hidden="true" />
+                        <Typography variant="body2" sx={{...ColleagueFeedback, color: theme === "dark" ? "#fff" : "#242424" }}>{reco.testimonial}</Typography>
+                        <Box className="recommendation-author" sx={{...ImageContainer, justifyContent: 'flex-start'}}>
                             <Box component="img" src={reco.image} alt={`${reco.name}-image`} sx={MobileImageStyle}/>
+                            <Box>
+                                <Typography variant="body1" sx={{...ColleagueName, color: theme === "dark" ? "#fff" : "black" }}>{reco.name}</Typography>
+                                <Typography variant="body2" sx={{...ColleaguePosition, color: theme === "dark" ? "#ccc" : "#666" }}>{reco.position}</Typography>
+                            </Box>
                         </Box>
-                        <Typography variant="body1" sx={{...ColleagueName, color: theme === "dark" ? "#fff" : "black" }}>{reco.name}</Typography>
-                        <Typography variant="body2" sx={{...ColleaguePosition, color: theme === "dark" ? "#fff" : "black" }}>{reco.position}</Typography>
-                        <Typography variant="body2" sx={{...ColleagueFeedback, color: theme === "dark" ? "#fff" : "black" }}>"{reco.testimonial}"</Typography>
                     </Stack>
                 </SwiperSlide>
             ))}
