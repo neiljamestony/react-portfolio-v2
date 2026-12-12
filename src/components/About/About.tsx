@@ -2,6 +2,10 @@ import { Box, Typography } from "@mui/material"
 import { BriefcaseBusiness, GraduationCap } from "lucide-react"
 
 export default function About() {
+    const startedYear = 2019;
+    const currentYear = new Date().getFullYear();
+    const experienceYears = currentYear - startedYear;
+    
     return (
         <Box component="section" aria-label="About Neil" className="portfolio-section about-section">
             <Box className="about-heading">
@@ -20,7 +24,7 @@ export default function About() {
                 </Typography>
             </Box>
             <Box className="about-highlights" aria-label="Highlights">
-                <Box className="about-highlight"><BriefcaseBusiness size={15} aria-hidden="true" /><Typography component="span">6 years in web development</Typography></Box>
+                <Box className="about-highlight"><BriefcaseBusiness size={15} aria-hidden="true" /><Typography component="span">{experienceYears} years in web development</Typography></Box>
                 <Box className="about-highlight"><GraduationCap size={16} aria-hidden="true" /><Typography component="span">B.S. Computer Science</Typography></Box>
             </Box>
         </Box>
