@@ -1,5 +1,5 @@
 import { Box, Typography } from "@mui/material"
-import { Blocks, Braces, Cloud, Database, FlaskConical, Wrench } from "lucide-react"
+import { Braces, Cloud, Database, FlaskConical, Wrench } from "lucide-react"
 
 const groups = [
   {
@@ -54,13 +54,6 @@ const groups = [
       { name: "Render", url: "https://render.com/docs" },
       { name: "Netlify", url: "https://docs.netlify.com/" },
     ],
-  },
-  {
-    title: "CMS & No-code",
-    icon: Blocks,
-    items: [
-      { name: "Google Connect Composer", url: "" }
-    ]
   },
   {
     title: "Developer Tools",
