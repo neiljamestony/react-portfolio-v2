@@ -1,5 +1,5 @@
 import { Box, Typography } from "@mui/material"
-import { Braces, Cloud, Database } from "lucide-react"
+import { Blocks, Braces, Cloud, Database, FlaskConical, Wrench } from "lucide-react"
 
 const groups = [
   {
@@ -10,11 +10,20 @@ const groups = [
       { name: "TypeScript", url: "https://www.typescriptlang.org/docs/" },
       { name: "React.js", url: "https://react.dev/" },
       { name: "Next.js", url: "https://nextjs.org/docs" },
+      { name: "Styled Components", url: "https://styled-components.com/docs" },
+      { name: "Material UI", url: "https://mui.com/material-ui/getting-started/overview/" },
+      { name: "SCSS", url: "https://sass-lang.com/documentation" },
+      { name: "Tailwind CSS", url: "https://tailwindcss.com/docs" }
+    ],
+  },
+  {
+    title: "Testing",
+    icon: FlaskConical,
+    items: [
       { name: "React Testing Library", url: "https://testing-library.com/docs/react-testing-library/intro/" },
       { name: "Jest", url: "https://jestjs.io/docs/getting-started" },
       { name: "Mocha", url: "https://mochajs.org/" },
       { name: "Chai", url: "https://www.chaijs.com/" },
-      { name: "JWT", url: "https://jwt.io/" },
     ],
   },
   {
@@ -30,19 +39,41 @@ const groups = [
       { name: "PostgreSQL", url: "https://www.postgresql.org/docs/" },
       { name: "Prisma", url: "https://www.prisma.io/docs" },
       { name: "Supabase", url: "https://supabase.com/docs" },
+      { name: "JWT", url: "https://jwt.io/" },
+      { name: "OAuth", url: "https://oauth.net/2/" },
+      { name: "REST", url: "https://restfulapi.net/" },
     ],
   },
   {
     title: "Cloud & delivery",
     icon: Cloud,
     items: [
-      { name: "Azure DevOps", url: "https://learn.microsoft.com/azure/devops/" },
       { name: "Azure", url: "https://azure.microsoft.com/" },
+      { name: "AWS Lambda", url: "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html" },
+      { name: "Vercel", url: "https://vercel.com/docs" },
+      { name: "Render", url: "https://render.com/docs" },
+      { name: "Netlify", url: "https://docs.netlify.com/" },
+    ],
+  },
+  {
+    title: "CMS & No-code",
+    icon: Blocks,
+    items: [
+      { name: "Google Automation Workflow", url: "" }
+    ]
+  },
+  {
+    title: "Developer Tools",
+    icon: Wrench,
+    items: [
       { name: "Git", url: "https://git-scm.com/doc" },
       { name: "GitHub", url: "https://github.com/" },
       { name: "GitLab", url: "https://docs.gitlab.com/" },
-    ],
-  },
+      { name: "VS Code", url: "https://code.visualstudio.com/docs" },
+      { name: "Postman", url: "https://learning.postman.com/docs/getting-started/introduction/" },
+      { name: "Jira", url: "https://www.atlassian.com/software/jira/guides" },
+    ]
+  }
 ]
 
 export default function TechStackContent() {
