@@ -2,9 +2,9 @@ import { Box, Typography } from "@mui/material"
 import { ArrowUpRight, FolderGit2 } from "lucide-react"
 
 const projects = [
-  { name: "TriviaFern", url: "https://trivia-fern.vercel.app/" },
-  { name: "TaskFlow", url: "https://taskflow-fe-new.vercel.app/" },
-  { name: "NutStuff", url: "https://nutstuff.vercel.app/" }
+  { name: "TriviaFern", url: "https://trivia-fern.vercel.app/", description: "a quick, friendly quiz app for exploring fun topics and testing what you know." },
+  { name: "TaskFlow", url: "https://taskflow-fe-new.vercel.app/", description: "a task management app designed to help you stay organized and productive." },
+  { name: "NutStuff", url: "https://nutstuff.vercel.app/", description: "Investment insights, stock ideas, and market analysis for smarter decisions." }
 ]
 
 export default function ProjectsContent() {
@@ -26,7 +26,7 @@ export default function ProjectsContent() {
               <Box className="project-icon"><FolderGit2 size={19} strokeWidth={1.8} aria-hidden="true" /></Box>
               <Box className="project-copy">
                 <Typography component="h3" className="project-name">{project.name}</Typography>
-                <Typography component="span" className="project-link-label">Open project</Typography>
+                <Typography component="span" className="project-link-label">{project.description}</Typography>
               </Box>
               <ArrowUpRight size={19} className="project-arrow" aria-hidden="true" />
             </Box>
