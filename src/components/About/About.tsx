@@ -14,16 +14,13 @@ export default function About() {
             </Box>
             <Box className="about-copy">
                 <Typography component="p" className="about-lead">
-                    I’m a full-stack web developer based in Metro Manila. For {experienceYears} years, I’ve built web applications that are useful, reliable, and easy to use.
+                    I’m a full-stack software engineer based in Metro Manila, with {experienceYears} years of experience building practical, reliable web applications.
                 </Typography>
                 <Typography component="p" className="about-body">
-                    I’m self-taught and enjoy learning new tools and techniques. I focus on clean, maintainable code and practical solutions that serve both users and business goals.
+                    I work across the frontend and backend, shaping ideas into thoughtful digital experiences. I value clear interfaces, maintainable code, and solutions that work well for both people and the teams behind them.
                 </Typography>
                 <Typography component="p" className="about-body">
-                    I hold a Bachelor’s degree in Computer Science from St. Clare College of Caloocan. I bring curiosity and a steady engineering mindset to my work, and I’m always looking to grow through meaningful projects.
-                </Typography>
-                <Typography component="p" className="about-body">
-                    Right now, I'm focused on learning more on latest AI technologies and generative AI.
+                    I earned my Bachelor’s degree in Computer Science from St. Clare College of Caloocan. I’m self-taught by nature and continue to explore new tools, with a growing interest in AI and generative AI.
                 </Typography>
             </Box>
             <Box className="about-highlights" aria-label="Highlights">

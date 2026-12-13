@@ -7,6 +7,7 @@ import DesktopViewPort from './Profile/DesktopViewPort'
 import TechStack from './TechStack/TechStack'
 import Projects from './Projects/Projects'
 import Recommendations from './Recommendations/Recommendations'
+import DancingCat from './DancingCat/DancingCat'
 
 export default function DesktopContent() {
   return (
@@ -20,8 +21,9 @@ export default function DesktopContent() {
                 <Box className="desktop-experience">
                     <Experience/>
                 </Box>
-                <Box className="desktop-tech-stack">
+                <Box className="desktop-tech-column">
                     <TechStack/>
+                    <DancingCat/>
                 </Box>
                 <Box className="desktop-project-column">
                     <Projects/>
