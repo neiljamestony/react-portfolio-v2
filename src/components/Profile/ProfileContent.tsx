@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { Box, Button, IconButton, Typography } from "@mui/material"
-import { CalendarDays, Code2, Download, Github, Instagram, Linkedin, Mail, MapPin, Moon, Sun } from "lucide-react"
+import { Code2, Download, Github, Instagram, Linkedin, Mail, MapPin, Moon, Sun } from "lucide-react"
 import { useAppDispatch, useAppSelector } from "../../redux/hook/hook"
 import { setTheme } from "../../redux/reducer/ThemeReducer"
 import SendEmailComponent from "../SendEmail/SendEmail"
@@ -18,16 +18,6 @@ export default function ProfileContent({ variant }: ProfileContentProps) {
   const { theme } = useAppSelector((state) => state.themeState)
   const [emailOpen, setEmailOpen] = useState(false)
   const ThemeIcon = theme === "dark" ? Sun : Moon
-
-  const scheduleCall = () => {
-    const params = new URLSearchParams({
-      action: "TEMPLATE",
-      text: "Scheduled Call with James",
-      details: "Let's discuss your project or opportunities.",
-      location: "Google Meet",
-    })
-    window.open(`https://calendar.google.com/calendar/render?${params.toString()}`, "_blank", "noopener,noreferrer")
-  }
 
   const downloadCv = () => {
     window.open("https://drive.google.com/uc?export=download&id=1AoVA7mhtfzMxgyS82MHTx-X_a2lNXwiD", "_blank", "noopener,noreferrer")
@@ -67,13 +57,17 @@ export default function ProfileContent({ variant }: ProfileContentProps) {
               </Box>
             )}
             <Box className="profile-role-chip"><Code2 size={14} strokeWidth={1.8} aria-hidden="true" /><Typography component="span">Software Engineer</Typography></Box>
-            <Box className="profile-location"><MapPin size={15} aria-hidden="true" /><Typography component="span">Metro Manila, Philippines</Typography></Box>
+            <Box className="profile-location">
+              <Box className="profile-location-icon"><MapPin size={13} strokeWidth={1.8} aria-hidden="true" /></Box>
+              <Box className="profile-location-copy">
+                <Typography component="span" className="profile-location-name">Metro Manila, Philippines</Typography>
+              </Box>
+            </Box>
           </Box>
         </Box>
 
         <Box className="profile-actions">
-          <Button variant="outlined" className="profile-action profile-action-primary" onClick={scheduleCall} startIcon={<CalendarDays size={16} />}>Schedule a call</Button>
-          <Button variant="outlined" className="profile-action" onClick={() => setEmailOpen(true)} startIcon={<Mail size={16} />}>Send email</Button>
+          <Button variant="outlined" className="profile-action profile-action-primary" onClick={() => setEmailOpen(true)} startIcon={<Mail size={16} />}>Email me</Button>
           <Button variant="outlined" className="profile-action" onClick={downloadCv} startIcon={<Download size={16} />}>Download CV</Button>
         </Box>
       </Box>
