@@ -17,16 +17,6 @@ const groups = [
     ],
   },
   {
-    title: "Testing",
-    icon: FlaskConical,
-    items: [
-      { name: "React Testing Library", url: "https://testing-library.com/docs/react-testing-library/intro/" },
-      { name: "Jest", url: "https://jestjs.io/docs/getting-started" },
-      { name: "Mocha", url: "https://mochajs.org/" },
-      { name: "Chai", url: "https://www.chaijs.com/" },
-    ],
-  },
-  {
     title: "Backend & data",
     icon: Database,
     items: [
@@ -42,6 +32,16 @@ const groups = [
       { name: "JWT", url: "https://jwt.io/" },
       { name: "OAuth", url: "https://oauth.net/2/" },
       { name: "REST", url: "https://restfulapi.net/" },
+    ],
+  },
+  {
+    title: "Testing",
+    icon: FlaskConical,
+    items: [
+      { name: "React Testing Library", url: "https://testing-library.com/docs/react-testing-library/intro/" },
+      { name: "Jest", url: "https://jestjs.io/docs/getting-started" },
+      { name: "Mocha", url: "https://mochajs.org/" },
+      { name: "Chai", url: "https://www.chaijs.com/" },
     ],
   },
   {
