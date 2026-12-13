@@ -56,7 +56,7 @@ const groups = [
     ],
   },
   {
-    title: "Developer Tools",
+    title: "Developer tools",
     icon: Wrench,
     items: [
       { name: "Git", url: "https://git-scm.com/doc" },
