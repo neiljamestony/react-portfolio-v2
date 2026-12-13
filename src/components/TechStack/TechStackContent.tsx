@@ -59,7 +59,7 @@ const groups = [
     title: "CMS & No-code",
     icon: Blocks,
     items: [
-      { name: "Google Automation Workflow", url: "" }
+      { name: "Google Connect Composer", url: "" }
     ]
   },
   {
