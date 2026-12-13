@@ -16,6 +16,11 @@ function App() {
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", currentTheme);
+    try {
+      window.localStorage.setItem("portfolio-theme", currentTheme);
+    } catch {
+      // Keep the selected theme active for this session if storage is unavailable.
+    }
   }, [currentTheme]);
 
   return(
