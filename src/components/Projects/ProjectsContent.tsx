@@ -11,23 +11,25 @@ export default function ProjectsContent() {
   return (
     <Box component="section" aria-label="Selected projects" className="portfolio-section projects-section">
       <Box className="projects-heading">
-        <Typography component="span" className="projects-eyebrow">SELECTED WORK</Typography>
+        <Typography component="span" className="projects-eyebrow">PROJECTS</Typography>
         <Box className="projects-title-row">
           <Box>
-            <Typography component="h2" className="projects-title">Projects</Typography>
+            <Typography component="h2" className="projects-title">Selected work</Typography>
             <Typography component="p" className="projects-intro">A few things I’ve built and worked on.</Typography>
           </Box>
         </Box>
       </Box>
-      <Box className="projects-grid">
+      <Box component="ul" className="projects-list">
         {projects.map((project) => (
-          <Box component="a" className="project-card" href={project.url} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} project`} key={project.name}>
-            <Box className="project-card-topline">
-              <Box className="project-icon"><FolderGit2 size={17} strokeWidth={1.8} aria-hidden="true" /></Box>
-              <ArrowUpRight size={17} className="project-arrow" aria-hidden="true" />
+          <Box component="li" className="project-list-item" key={project.name}>
+            <Box component="a" className="project-row" href={project.url} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} project`}>
+              <Box className="project-icon"><FolderGit2 size={19} strokeWidth={1.8} aria-hidden="true" /></Box>
+              <Box className="project-copy">
+                <Typography component="h3" className="project-name">{project.name}</Typography>
+                <Typography component="span" className="project-link-label">Open project</Typography>
+              </Box>
+              <ArrowUpRight size={19} className="project-arrow" aria-hidden="true" />
             </Box>
-            <Typography component="h3" className="project-name">{project.name}</Typography>
-            <Typography component="span" className="project-link-label">View project</Typography>
           </Box>
         ))}
       </Box>
