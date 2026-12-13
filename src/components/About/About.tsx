@@ -22,6 +22,9 @@ export default function About() {
                 <Typography component="p" className="about-body">
                     I hold a Bachelor’s degree in Computer Science from St. Clare College of Caloocan. I bring curiosity and a steady engineering mindset to my work, and I’m always looking to grow through meaningful projects.
                 </Typography>
+                <Typography component="p" className="about-body">
+                    Right now, I'm focused on learning more on latest AI technologies and generative AI.
+                </Typography>
             </Box>
             <Box className="about-highlights" aria-label="Highlights">
                 <Box className="about-highlight"><BriefcaseBusiness size={15} aria-hidden="true" /><Typography component="span">{experienceYears} years in web development</Typography></Box>
