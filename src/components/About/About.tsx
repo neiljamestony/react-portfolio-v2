@@ -1,5 +1,4 @@
 import { Box, Typography } from "@mui/material"
-import { BriefcaseBusiness, GraduationCap } from "lucide-react"
 
 export default function About() {
     const startedYear = 2019;
