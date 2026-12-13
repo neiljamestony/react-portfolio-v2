@@ -1,5 +1,5 @@
 export const ScheduleACall = {
-  fontFamily: "Poppins, sans-serif",
+  fontFamily: "Inter, sans-serif",
   borderColor: "black",
   textTransform: "none",
   width: "100%",
@@ -9,7 +9,7 @@ export const ScheduleACall = {
 }
 
 export const SendEmail = {
-  fontFamily: "Poppins, sans-serif",
+  fontFamily: "Inter, sans-serif",
   textTransform: "none",
   width: "100%",
   fontSize: 12,

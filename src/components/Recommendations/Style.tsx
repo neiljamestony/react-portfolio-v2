@@ -1,5 +1,5 @@
 export const RecommendationTitle = {
-    fontFamily: 'Poppins, sans-serif', 
+    fontFamily: 'DM Sans, sans-serif',
     fontWeight: 'bold', 
     marginTop: 1.5
 }
@@ -26,20 +26,20 @@ export const ImageStyle = {
 }
 
 export const ColleagueName = {
-    fontFamily: "Poppins, sans-serif", 
+    fontFamily: "Inter, sans-serif",
     textAlign: "center", 
     fontSize: 14,
     fontWeight: "bold",
 }
 
 export const ColleaguePosition = {
-    fontFamily: "Poppins, sans-serif", 
+    fontFamily: "Inter, sans-serif",
     textAlign: "center", 
     fontSize: 12
 }
 
 export const ColleagueFeedback = {
-    fontFamily: "Poppins, sans-serif", 
+    fontFamily: "Inter, sans-serif",
     textAlign: "center", 
     padding: 0,
     fontStyle: 'italic', 
@@ -50,7 +50,7 @@ export const ColleagueFeedback = {
 // MOBILE VIEW PORT
 
 export const MobileViewPortRecommendationTitle = {
-    fontFamily: 'Poppins',
+    fontFamily: 'DM Sans, sans-serif',
     fontSize: 20,
     fontWeight: 'bold'
 }

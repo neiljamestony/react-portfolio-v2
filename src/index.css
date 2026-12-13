@@ -1,5 +1,5 @@
 :root {
-  font-family: "Poppins", sans-serif;
+  font-family: "Inter", sans-serif;
   font-weight: 400;
   font-style: normal;
   color-scheme: light;
@@ -35,4 +35,7 @@ body {
 }
 
 * { box-sizing: border-box; }
+#root, #root * { font-family: "Inter", sans-serif; }
+#root h1, #root h2, #root h3, #root h4, #root h5, #root h6,
+#root .recommendation-section > div:first-child { font-family: "DM Sans", sans-serif; }
 button, a { -webkit-tap-highlight-color: transparent; }

@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { Box, Button, IconButton, Typography } from "@mui/material"
-import { CalendarDays, Download, Mail, MapPin, Moon, Sun } from "lucide-react"
+import { CalendarDays, Code2, Download, Mail, MapPin, Moon, Sun } from "lucide-react"
 import { useAppDispatch, useAppSelector } from "../../redux/hook/hook"
 import { setTheme } from "../../redux/reducer/ThemeReducer"
 import SendEmailComponent from "../SendEmail/SendEmail"
@@ -50,7 +50,7 @@ export default function ProfileContent({ variant }: ProfileContentProps) {
                 <ThemeIcon size={17} strokeWidth={1.8} aria-hidden="true" />
               </IconButton>
             </Box>
-            <Typography component="p" className="profile-role">Software Engineer</Typography>
+            <Box className="profile-role-chip"><Code2 size={14} strokeWidth={1.8} aria-hidden="true" /><Typography component="span">Software Engineer</Typography></Box>
             <Box className="profile-location"><MapPin size={15} aria-hidden="true" /><Typography component="span">Metro Manila, Philippines</Typography></Box>
           </Box>
         </Box>
