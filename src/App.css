@@ -35,14 +35,11 @@ body { background: var(--bg); }
 .profile-verified { width: 19px; height: 19px; flex: 0 0 19px; object-fit: contain; }
 .profile-theme-toggle.MuiIconButton-root { width: 40px; height: 40px; flex: 0 0 40px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); transition: color 160ms ease, background 160ms ease, border-color 160ms ease, transform 160ms ease; }
 .profile-theme-toggle.MuiIconButton-root:hover { transform: translateY(-1px); border-color: var(--text); background: var(--text); color: var(--surface); }
-.profile-role-chip { display: inline-flex; align-items: center; gap: 7px; width: fit-content; margin-top: 11px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); }
-.profile-role-chip svg { flex: 0 0 auto; color: var(--muted); }
-.profile-role-chip .MuiTypography-root { color: inherit; font-size: 11px; font-weight: 600; line-height: 1.2; }
-.profile-location { display: inline-flex; width: fit-content; align-items: center; gap: 8px; margin-top: 12px; color: var(--muted); }
-.profile-location-icon { display: grid; width: 30px; height: 30px; flex: 0 0 30px; place-items: center; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--text); }
-.profile-location-copy { display: flex; flex-direction: column; gap: 3px; }
-.profile-location-label.MuiTypography-root { color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .12em; line-height: 1.2; }
-.profile-location-name.MuiTypography-root { color: var(--text); font-size: 12px; font-weight: 500; line-height: 1.35; }
+.profile-role-chip, .profile-location { display: inline-flex; align-items: center; gap: 7px; width: fit-content; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); }
+.profile-role-chip { margin-top: 11px; }
+.profile-location { margin-top: 12px; }
+.profile-role-chip svg, .profile-location svg { flex: 0 0 auto; color: var(--muted); }
+.profile-role-chip .MuiTypography-root, .profile-location .MuiTypography-root { color: inherit; font-size: 11px; font-weight: 600; line-height: 1.2; }
 .profile-social-links { display: flex; align-self: stretch; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .profile-social-chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--muted); font-size: 10px; font-weight: 600; line-height: 1.2; text-decoration: none; transition: color 150ms ease, border-color 150ms ease, background 150ms ease; }
 .profile-social-chip:hover { border-color: var(--text); background: var(--text); color: var(--surface); }
@@ -245,10 +242,7 @@ body { background: var(--bg); }
   .profile-card-mobile .profile-verified { width: 15px; height: 15px; flex-basis: 15px; }
   .profile-card-mobile .profile-theme-toggle.MuiIconButton-root { position: absolute; top: 12px; right: 13px; width: 36px; height: 36px; }
   .profile-card-mobile .profile-role-chip { align-self: center; margin-top: 7px; padding: 6px 9px; }
-  .profile-card-mobile .profile-location { justify-content: flex-start; margin: 12px auto 0; gap: 7px; }
-  .profile-card-mobile .profile-location-icon { width: 28px; height: 28px; flex-basis: 28px; border-radius: 8px; }
-  .profile-location-label.MuiTypography-root { font-size: 8px; }
-  .profile-location-name.MuiTypography-root { font-size: 11px; }
+  .profile-card-mobile .profile-location { justify-content: flex-start; margin: 12px auto 0; padding: 6px 9px; gap: 7px; }
   .profile-card-mobile .profile-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
   .profile-card .profile-actions .profile-action.MuiButton-root { min-height: 42px; padding: 8px 10px; font-size: 11px; }
   .portfolio-section { height: auto; padding: 20px; margin: 0; border-radius: 18px; }

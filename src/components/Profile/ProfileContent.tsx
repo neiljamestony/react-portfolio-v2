@@ -58,10 +58,8 @@ export default function ProfileContent({ variant }: ProfileContentProps) {
             )}
             <Box className="profile-role-chip"><Code2 size={14} strokeWidth={1.8} aria-hidden="true" /><Typography component="span">Software Engineer</Typography></Box>
             <Box className="profile-location">
-              <Box className="profile-location-icon"><MapPin size={13} strokeWidth={1.8} aria-hidden="true" /></Box>
-              <Box className="profile-location-copy">
-                <Typography component="span" className="profile-location-name">Metro Manila, Philippines</Typography>
-              </Box>
+              <MapPin size={14} strokeWidth={1.8} aria-hidden="true" />
+              <Typography component="span">Metro Manila, Philippines</Typography>
             </Box>
           </Box>
         </Box>
