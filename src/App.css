@@ -34,6 +34,8 @@ body { background: var(--bg); }
 .profile-name.MuiTypography-root { margin: 0; color: var(--text); font-size: clamp(23px, 3vw, 32px); font-weight: 700; line-height: 1.12; letter-spacing: -.05em; }
 .profile-verified { width: 19px; height: 19px; flex: 0 0 19px; object-fit: contain; }
 .profile-theme-toggle.MuiIconButton-root { width: 40px; height: 40px; flex: 0 0 40px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); transition: color 160ms ease, background 160ms ease, border-color 160ms ease, transform 160ms ease; }
+.profile-theme-toggle svg { animation: theme-icon-arrive 260ms cubic-bezier(.2, .75, .25, 1) both; }
+@keyframes theme-icon-arrive { from { opacity: 0; transform: rotate(-55deg) scale(.72); } to { opacity: 1; transform: rotate(0) scale(1); } }
 .profile-theme-toggle.MuiIconButton-root:hover { transform: translateY(-1px); border-color: var(--text); background: var(--text); color: var(--surface); }
 .profile-role-chip, .profile-location { display: inline-flex; align-items: center; gap: 7px; width: fit-content; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); }
 .profile-meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-top: 11px; }
@@ -225,6 +227,10 @@ body { background: var(--bg); }
 .email-result-icon.is-error { border-style: dashed; }
 .email-result-content.MuiDialogContent-root { padding: 0 24px 10px; color: var(--muted); }
 .email-result-content .MuiTypography-root { margin: 0; font-size: 12px; line-height: 1.7; }
+@media (prefers-reduced-motion: reduce) {
+  :root { transition-duration: 0s; }
+  .profile-theme-toggle svg { animation: none; }
+}
 @media (max-width: 600px) {
   .email-dialog .MuiDialog-paper, .email-result-dialog .MuiDialog-paper { margin: 16px; border-radius: 18px; }
   .email-dialog .MuiDialogTitle-root { padding: 20px 18px 12px; }

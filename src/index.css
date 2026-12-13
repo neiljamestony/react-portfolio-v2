@@ -1,3 +1,33 @@
+@property --bg {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f5f5f5;
+}
+
+@property --surface {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #fff;
+}
+
+@property --text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #171717;
+}
+
+@property --muted {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #686868;
+}
+
+@property --line {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #e5e5e5;
+}
+
 :root {
   font-family: "Inter", sans-serif;
   font-weight: 400;
@@ -9,6 +39,7 @@
   --muted: #686868;
   --line: #e5e5e5;
   --shadow: 0 14px 40px rgb(0 0 0 / 5%);
+  transition: --bg 280ms ease, --surface 280ms ease, --text 280ms ease, --muted 280ms ease, --line 280ms ease;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;

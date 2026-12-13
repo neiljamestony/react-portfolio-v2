@@ -23,10 +23,6 @@ export default function About() {
                     I earned my Bachelor’s degree in Computer Science from St. Clare College of Caloocan. I’m self-taught by nature and continue to explore new tools, with a growing interest in AI and generative AI.
                 </Typography>
             </Box>
-            <Box className="about-highlights" aria-label="Highlights">
-                <Box className="about-highlight"><BriefcaseBusiness size={15} aria-hidden="true" /><Typography component="span">{experienceYears} years in web development</Typography></Box>
-                <Box className="about-highlight"><GraduationCap size={16} aria-hidden="true" /><Typography component="span">B.S. Computer Science</Typography></Box>
-            </Box>
         </Box>
     )
 }
