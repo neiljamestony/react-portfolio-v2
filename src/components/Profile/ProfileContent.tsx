@@ -17,10 +17,13 @@ export default function ProfileContent({ variant }: ProfileContentProps) {
   const dispatch = useAppDispatch()
   const { theme } = useAppSelector((state) => state.themeState)
   const [emailOpen, setEmailOpen] = useState(false)
+  const [downloadStarted, setDownloadStarted] = useState(false)
   const ThemeIcon = theme === "dark" ? Sun : Moon
 
   const downloadCv = () => {
     window.open("https://drive.google.com/uc?export=download&id=1AoVA7mhtfzMxgyS82MHTx-X_a2lNXwiD", "_blank", "noopener,noreferrer")
+    setDownloadStarted(true)
+    window.setTimeout(() => setDownloadStarted(false), 1100)
   }
 
   return (
@@ -68,7 +71,15 @@ export default function ProfileContent({ variant }: ProfileContentProps) {
 
         <Box className="profile-actions">
           <Button variant="outlined" className="profile-action profile-action-primary" onClick={() => setEmailOpen(true)} startIcon={<Mail size={16} />}>Email me</Button>
-          <Button variant="outlined" className="profile-action" onClick={downloadCv} startIcon={<Download size={16} />}>Download CV</Button>
+          <Button
+            variant="outlined"
+            className={`profile-action profile-action-download${downloadStarted ? " is-opening" : ""}`}
+            onClick={downloadCv}
+            aria-busy={downloadStarted}
+            startIcon={<Download size={16} className="profile-download-icon" />}
+          >
+            {downloadStarted ? "Opening CV…" : "Download CV"}
+          </Button>
         </Box>
       </Box>
       <SendEmailComponent open={emailOpen} handleClose={() => setEmailOpen(false)} />

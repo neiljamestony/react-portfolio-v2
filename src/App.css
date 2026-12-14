@@ -48,6 +48,8 @@ body { background: var(--bg); }
 .profile-social-chip:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .profile-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 24px; }
 .profile-card .profile-actions .profile-action.MuiButton-root { min-width: 0; min-height: 44px; padding: 9px 13px; border: 1px solid var(--line); border-radius: 12px; color: var(--text); font-size: 12px; font-weight: 600; letter-spacing: 0; line-height: 1.3; text-transform: none; transition: transform 160ms ease, background 160ms ease, border-color 160ms ease; }
+.profile-action-download.is-opening .profile-download-icon { animation: cv-download-bounce 520ms ease-in-out infinite; }
+@keyframes cv-download-bounce { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
 .profile-card .profile-actions .profile-action.MuiButton-root:hover { transform: translateY(-2px); border-color: var(--text); background: var(--bg); }
 .profile-card .profile-actions .profile-action-primary.MuiButton-root { border-color: var(--text); background: var(--text); color: var(--surface); }
 .profile-card .profile-actions .profile-action-primary.MuiButton-root:hover { border-color: var(--text); background: var(--muted); }
@@ -244,6 +246,7 @@ body { background: var(--bg); }
 @media (prefers-reduced-motion: reduce) {
   :root { transition-duration: 0s; }
   .profile-theme-toggle svg { animation: none; }
+  .profile-action-download.is-opening .profile-download-icon { animation: none; }
   .pixel-thor-cape, .pixel-thor-idle, .pixel-thor-hammer, .pixel-doom-cape, .pixel-doom-idle, .pixel-doom-glint, .pixel-ironman-idle, .pixel-ironman-glow { animation: none; }
 }
 @media (max-width: 600px) {
