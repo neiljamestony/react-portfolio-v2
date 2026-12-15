@@ -17,13 +17,16 @@ export default function SendEmail({ open, handleClose }: { open: boolean, handle
     message: "",
     to_email: "",
   })
-
+  const disabled_send_button = formData.from_name === "" && formData.message === "" && !loading;
   const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = event.target
     setFormData((previous) => ({ ...previous, [name]: value }))
   }
 
-  const resetForm = () => setFormData({ from_name: "", message: "", to_email: "" })
+  const resetForm = () => {
+    setFormData({ from_name: "", message: "", to_email: "" })
+    handleClose();
+  }
 
   const handleSendEmail = async () => {
     try {
@@ -35,7 +38,6 @@ export default function SendEmail({ open, handleClose }: { open: boolean, handle
       setStatus(true)
     } finally {
       setLoading(false)
-      handleClose()
       setOpenDisplayMessage(true)
       resetForm()
     }
@@ -90,8 +92,8 @@ export default function SendEmail({ open, handleClose }: { open: boolean, handle
           </Stack>
         </DialogContent>
         <DialogActions className="email-dialog-actions">
-          <Button className="email-dialog-cancel" onClick={handleClose} disabled={loading}>Cancel</Button>
-          <Button className="email-dialog-submit" onClick={handleSendEmail} disabled={loading} startIcon={loading ? <CircularProgress size={16} /> : <Send size={15} />}>
+          <Button className="email-dialog-cancel" onClick={resetForm} disabled={loading}>Cancel</Button>
+          <Button className="email-dialog-submit" onClick={handleSendEmail} disabled={disabled_send_button} startIcon={loading ? <CircularProgress size={16} /> : <Send size={15} />}>
             {loading ? "Sending message…" : "Send message"}
           </Button>
         </DialogActions>

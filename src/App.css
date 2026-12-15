@@ -264,6 +264,7 @@ body { background: var(--bg); }
 .email-dialog .email-dialog-cancel.MuiButton-root:hover { background: var(--bg); color: var(--text); }
 .email-dialog .email-dialog-submit.MuiButton-root, .email-result-dialog .email-dialog-submit.MuiButton-root { min-height: 42px; padding: 9px 17px; border: 1px solid var(--text); border-radius: 11px; background: var(--text); color: var(--surface); font-size: 12px; font-weight: 600; text-transform: none; }
 .email-dialog .email-dialog-submit.MuiButton-root:hover, .email-result-dialog .email-dialog-submit.MuiButton-root:hover { border-color: var(--muted); background: var(--muted); }
+.email-dialog .email-dialog-submit:disabled { cursor: not-allowed; opacity: .6; }
 .email-dialog-submit .MuiCircularProgress-root { color: currentColor; }
 .email-result-dialog .MuiDialogTitle-root { display: flex; align-items: center; gap: 12px; padding: 24px 24px 10px; }
 .email-result-title .MuiTypography-root { margin: 0; color: var(--text); font-size: 19px; font-weight: 700; }
