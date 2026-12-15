@@ -150,14 +150,42 @@ body { background: var(--bg); }
 .experience-entry.is-current .experience-marker { border-color: var(--text); background: var(--text); box-shadow: 0 0 0 4px var(--bg); }
 .experience-entry-card { min-width: 0; padding: 12px 13px; border: 1px solid var(--line); border-radius: 13px; background: var(--bg); transition: border-color 160ms ease, transform 160ms ease; }
 .experience-entry.is-current .experience-entry-card { border-color: color-mix(in srgb, var(--text) 38%, var(--line)); background: var(--surface); }
+.experience-entry.is-internship .experience-entry-card { background: color-mix(in srgb, var(--bg) 76%, var(--surface)); }
 .experience-entry-card:hover { transform: translateX(2px); }
+.experience-entry-trigger { display: block; width: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.experience-entry-trigger:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-radius: 14px; }
 .experience-entry-topline { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
-.experience-role.MuiTypography-root { min-width: 0; margin: 0; color: var(--text); font-size: 12px; font-weight: 700; line-height: 1.45; }
-.experience-year { flex: 0 0 auto; padding: 2px 0 2px 9px; border-left: 1px solid var(--line); color: var(--muted); font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .035em; line-height: 1.4; }
+.experience-role-group { display: flex; min-width: 0; flex-wrap: wrap; align-items: center; gap: 6px; }
+.experience-role.MuiTypography-root { min-width: 0; margin: 0; color: var(--text); font-size: 12px; font-weight: 700; line-height: 1.4; }
+.experience-kind-badge.MuiTypography-root { flex: 0 0 auto; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; }
+.experience-year { flex: 0 0 auto; padding: 2px 0 2px 9px; border-left: 1px solid var(--line); color: var(--muted); font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .035em; line-height: 1.4; white-space: nowrap; }
 .experience-year.current-year { border-left-color: var(--text); background: transparent; color: var(--text); font-weight: 700; }
 .experience-organization { display: flex; align-items: center; gap: 6px; margin-top: 6px; color: var(--muted); }
 .experience-organization .MuiTypography-root { min-width: 0; color: inherit; font-size: 10px; line-height: 1.4; }
 .experience-organization svg { flex: 0 0 auto; }
+.experience-dialog, .experience-dialog * { font-family: "Inter", sans-serif; }
+.experience-dialog .MuiDialog-paper { overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); color: var(--text); box-shadow: 0 24px 70px rgb(0 0 0 / 18%); }
+.experience-dialog-title.MuiDialogTitle-root { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 24px 24px 14px; }
+.experience-dialog-heading { display: flex; min-width: 0; align-items: center; gap: 13px; }
+.experience-dialog-icon { display: grid; width: 44px; height: 44px; flex: 0 0 44px; place-items: center; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); color: var(--text); }
+.experience-dialog-eyebrow.MuiTypography-root { display: block; margin-bottom: 4px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .13em; line-height: 1.3; }
+.experience-dialog-heading-text.MuiTypography-root { margin: 0; color: var(--text); font-size: 20px; font-weight: 700; line-height: 1.2; }
+.experience-dialog-close.MuiIconButton-root { width: 34px; height: 34px; flex: 0 0 34px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); }
+.experience-dialog-close.MuiIconButton-root:hover { background: var(--bg); color: var(--text); }
+.experience-dialog-content.MuiDialogContent-root { padding: 0 24px 18px; border: 0; }
+.experience-sample-notice { margin-bottom: 14px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 12px; background: var(--bg); color: var(--muted); font-size: 11px; line-height: 1.55; }
+.experience-dialog-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 9px; margin-bottom: 15px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 13px; background: var(--bg); }
+.experience-dialog-meta-item { display: flex; min-width: 0; align-items: center; gap: 8px; color: var(--muted); }
+.experience-dialog-meta-item svg { flex: 0 0 auto; }
+.experience-dialog-meta-item .MuiTypography-root { color: var(--text); font-size: 11px; line-height: 1.4; }
+.experience-dialog-period { flex: 0 0 auto; color: var(--muted); font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.experience-dialog-summary.MuiTypography-root { margin: 0 0 18px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.experience-dialog-subtitle.MuiTypography-root { margin: 0 0 9px; color: var(--text); font-size: 12px; font-weight: 700; }
+.experience-detail-list { display: grid; gap: 9px; margin: 0; padding: 0 0 0 17px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+.experience-detail-list li::marker { color: var(--text); }
+.experience-dialog-actions.MuiDialogActions-root { padding: 12px 24px 22px; }
+.experience-dialog-done.MuiButton-root { min-height: 40px; padding: 8px 16px; border: 1px solid var(--text); border-radius: 11px; background: var(--text); color: var(--surface); font-size: 11px; font-weight: 600; text-transform: none; }
+.experience-dialog-done.MuiButton-root:hover { background: var(--muted); }
 .projects-section { padding: clamp(20px, 2.5vw, 28px); }
 .about-section { display: flex; flex-direction: column; padding: clamp(20px, 2.5vw, 28px); }
 .about-heading { margin-bottom: 16px; }
@@ -278,6 +306,38 @@ body { background: var(--bg); }
   .profile-card .profile-actions .profile-action.MuiButton-root { min-height: 42px; padding: 8px 10px; font-size: 11px; }
   .portfolio-section { height: auto; padding: 20px; margin: 0; border-radius: 18px; }
   .portfolio-section > div:first-child { font-size: 20px !important; margin-bottom: 16px !important; }
+  .experience-section { padding: 18px 16px; }
+  .experience-heading { margin-bottom: 14px; }
+  .experience-intro.MuiTypography-root { font-size: 11px; }
+  .experience-timeline { gap: 7px; }
+  .experience-entry { padding-left: 18px; }
+  .experience-entry::before { left: 5px; }
+  .experience-marker { left: 0; width: 10px; height: 10px; }
+  .experience-entry-card { padding: 9px 10px; border-radius: 11px; }
+  .experience-entry-topline { flex-wrap: nowrap; align-items: center; gap: 5px; }
+  .experience-role-group { flex-wrap: wrap; gap: 4px; }
+  .experience-role.MuiTypography-root { font-size: 12px; line-height: 1.45; }
+  .experience-year { padding-left: 0; border-left: 0; font-size: 9px; }
+  .experience-organization { gap: 5px; margin-top: 4px; }
+  .experience-organization svg { width: 12px; height: 12px; }
+  .experience-organization .MuiTypography-root { font-size: 11px; }
+  .experience-dialog .MuiDialog-paper { max-height: calc(100dvh - 24px); margin: 12px; border-radius: 18px; }
+  .experience-dialog-title.MuiDialogTitle-root { align-items: center; gap: 10px; padding: 16px 16px 10px; }
+  .experience-dialog-heading { gap: 10px; }
+  .experience-dialog-icon { width: 38px; height: 38px; flex-basis: 38px; border-radius: 12px; }
+  .experience-dialog-heading-text.MuiTypography-root { font-size: 17px; }
+  .experience-dialog-close.MuiIconButton-root { width: 32px; height: 32px; flex-basis: 32px; }
+  .experience-dialog-content.MuiDialogContent-root { padding: 0 16px 12px; }
+  .experience-sample-notice { margin-bottom: 10px; padding: 8px 10px; font-size: 10px; }
+  .experience-dialog-meta { gap: 6px; margin-bottom: 11px; padding: 8px 10px; }
+  .experience-dialog-meta-item { gap: 6px; }
+  .experience-dialog-meta-item .MuiTypography-root { font-size: 10px; }
+  .experience-dialog-period { font-size: 9px; }
+  .experience-dialog-summary.MuiTypography-root { margin-bottom: 14px; font-size: 11px; line-height: 1.6; }
+  .experience-dialog-subtitle.MuiTypography-root { margin-bottom: 7px; font-size: 11px; }
+  .experience-detail-list { gap: 7px; font-size: 10px; line-height: 1.55; }
+  .experience-dialog-actions.MuiDialogActions-root { padding: 8px 16px 14px; }
+  .experience-dialog-done.MuiButton-root { min-height: 38px; }
   .tech-stack-title.MuiTypography-root { font-size: 23px; }
   .tech-category-grid { grid-template-columns: minmax(0, 1fr); gap: 9px; }
   .tech-category:last-child { grid-column: auto; }
