@@ -28,8 +28,14 @@ export default function Recommendations() {
     {
       name: "Michael Antoni",
       position: "Senior Software Engineer",
-      testimonial: "I witnessed his remarkable growth and commitment firsthand. he consistently exceeded my expectations, showcasing exceptional skills and making valuable contributions. I have no doubt that Neil will thrive in any endeavor.",
+      testimonial: "Neil is very passionate about learning and growing as a Full Stack Engineer. I’ve seen his transition over the years, and I can confidently say that his achievements are remarkable. His problem-solving skills are unmatched, and he always embraces new challenges with determination. Wishing him nothing but the best as he continues to excel in his career.",
       image: "/image/mike-img.png"
+    },
+    {
+      name: "Alejandro Mendoza",
+      position: "NOC Team Lead",
+      testimonial: "I highly recommend Neil James Tony for his strong focus and excellent work ethic. During our college years, we balanced multiple sidelines while simultaneously refining and translating our thesis. Neil consistently showed dedication, discipline, and goal-oriented mindset, making him a reliable and hardworking teammate.",
+      image: "/image/al-image.jpg"
     },
   ];
 

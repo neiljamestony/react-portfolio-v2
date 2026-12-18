@@ -7,7 +7,7 @@ export default function Footer() {
     <Box className="portfolio-footer" sx={{ color: theme === "dark" ? "#fff" : "black" }}>
         <Divider />
         <Box className="portfolio-footer-content">
-            <Typography variant="subtitle2">© {new Date().getFullYear()} All rights reserved.</Typography>
+            <Typography variant="subtitle2">© 2025 All rights reserved.</Typography>
         </Box>
     </Box>
   )
